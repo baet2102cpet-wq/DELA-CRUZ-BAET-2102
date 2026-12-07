@@ -2,18 +2,15 @@
 #BAET 2102
 #GRADE LIST ANALYZER
 
-quiz_scores = []
+quiz_results = []
+counter = 1
 
-for quiz_no in range(1, 6):
-    entered_score = float(input(f"Enter quiz score {quiz_no}: "))
-    quiz_scores.append(entered_score)
+while counter < 6:
+    result = float(input(f"Enter quiz score {counter}: "))
+    quiz_results += [result]
+    counter += 1
 
-ordered_scores = sorted(quiz_scores)
-top_score = max(quiz_scores)
-bottom_score = min(quiz_scores)
-mean_score = sum(quiz_scores) / len(quiz_scores)
-
-print("Sorted scores:", ordered_scores)
-print("Highest score:", top_score)
-print("Lowest score:", bottom_score)
-print("Average score:", format(round(mean_score, 1), ".1f"))
+print("Sorted scores:", sorted(quiz_results))
+print("Highest score:", max(quiz_results))
+print("Lowest score:", min(quiz_results))
+print("Average score:", format(sum(quiz_results) / len(quiz_results), ".1f"))

@@ -2,10 +2,10 @@
 #BAET 2102
 #SHOPPING LIST MANAGER
 
-grocery_items = ["rice", "eggs", "milk"]
+grocery_items = ["bananas", "cheese", "juice"]
 
-grocery_items += ["bread", "apples"]
-grocery_items = [product for product in grocery_items if product != "milk"]
+grocery_items += ["carrots", "tuna"]
+grocery_items = [item for item in grocery_items if item != "juice"]
 
 print("Final shopping list:", grocery_items)
-print("Number of items left:", grocery_items.__len__())
+print("Number of items left:", len(grocery_items))

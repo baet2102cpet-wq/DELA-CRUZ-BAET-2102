@@ -2,7 +2,7 @@
 #BAET 2102
 #EVEN NUMBERS FILTER
 
-values = [12, 7, 9, 4, 15, 22, 31, 18, 6, 11]
+values = [2, 11, 18, 25, 32, 37, 44, 49, 6, 15]
 
 filtered_evens = list(filter(lambda item: item % 2 == 0, values))
 
